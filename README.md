@@ -16,21 +16,6 @@ A data analytics project looking at 1 year of daily air quality across 10 major 
 - `data/aqi_india.csv` - saved dataset (3,650 rows)
 - `requirements.txt` - packages needed to run the project
 
-## How to Run
-
-1. Install packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-2. (Optional) Download fresh data:
-   ```bash
-   python get_data.py
-   ```
-
-3. Run the dashboard:
-   ```bash
-   streamlit run app.py
    ```
 
 ## Main Observations
